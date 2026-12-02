@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Samplé : réglages</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<main>
+  <h1>Samplé</h1>
+  <p class="intro">Ouvre une vidéo musicale sur YouTube : un petit encart en bas à droite affiche les samples du morceau.</p>
+
+  <section>
+    <h2>Clé Genius</h2>
+    <p>Genius connaît beaucoup de samples (surtout rap et R&amp;B). Sans clé, seul MusicBrainz est utilisé et on trouve beaucoup moins de résultats.</p>
+    <ol>
+      <li>Crée ou ouvre ton compte sur <a href="https://genius.com/api-clients/new" target="_blank" rel="noopener">genius.com/api-clients/new</a>.</li>
+      <li>App Name : <code>Samplé</code> · App Website URL : n'importe quelle adresse (par ex. ton GitHub). Puis <b>Save</b>.</li>
+      <li>Clique sur <b>Generate Access Token</b> et copie le <b>Client Access Token</b>.</li>
+    </ol>
+    <form id="f">
+      <label for="cle">Client Access Token</label>
+      <div class="ligne">
+        <input id="cle" type="password" autocomplete="off" spellcheck="false" placeholder="Colle ta clé ici">
+        <button type="button" id="voir" class="sec">Afficher</button>
+      </div>
+      <div class="ligne">
+        <button type="submit">Enregistrer et tester</button>
+        <button type="button" id="effacer" class="sec">Effacer</button>
+      </div>
+      <p id="etat" role="status"></p>
+    </form>
+    <p class="note">La clé reste sur cet ordinateur et n'est envoyée qu'à Genius.</p>
+  </section>
+</main>
+<script src="options.js"></script>
+</body>
+</html>
