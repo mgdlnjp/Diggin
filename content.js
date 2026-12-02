@@ -1,4 +1,4 @@
-// Bouton « Samples » placé juste à côté du titre de la vidéo YouTube : détecte le morceau et
+// Bouton « Diggin' » placé juste à côté du titre de la vidéo YouTube : détecte le morceau et
 // ouvre sa page WhoSampled (tous les samples y sont listés). Aucune donnée n'est lue sur
 // WhoSampled : l'extension construit seulement le lien. Isolé dans un Shadow DOM.
 (() => {
@@ -55,7 +55,7 @@
   .recherche:hover { color: var(--accent); }
 </style>
 <span class="boite">
-  <a class="principal" target="_blank" rel="noopener">${DISQUE}<span>Samples</span><span class="fleche">↗</span></a>
+  <a class="principal" target="_blank" rel="noopener">${DISQUE}<span>Diggin'</span><span class="fleche">↗</span></a>
   <button class="corriger" type="button" title="Pas le bon morceau ? Corriger" aria-label="Corriger le morceau">✎</button>
   <form hidden>
     <div class="etiquette">Morceau recherché</div>

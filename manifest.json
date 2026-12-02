@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Samplé",
-  "version": "2.1.0",
-  "description": "Sur YouTube, un bouton « Samples » à côté du titre ouvre la page WhoSampled du morceau.",
+  "name": "Diggin'",
+  "version": "2.2.0",
+  "description": "Sur YouTube, un bouton « Diggin' » à côté du titre ouvre la page WhoSampled du morceau et tous ses samples.",
   "background": {
     "service_worker": "background.js"
   },
@@ -18,7 +18,7 @@
     }
   ],
   "action": {
-    "default_title": "Samplé : voir les samples du morceau",
+    "default_title": "Diggin' : voir les samples du morceau",
     "default_icon": {
       "16": "icons/16.png",
       "32": "icons/32.png",

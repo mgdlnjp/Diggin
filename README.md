@@ -1,6 +1,6 @@
-# Samplé
+# Diggin'
 
-Extension Chrome : sur une vidéo musicale YouTube, un petit bouton « Samples » juste à côté du titre
+Extension Chrome : sur une vidéo musicale YouTube, un petit bouton « Diggin' » juste à côté du titre
 ouvre directement la page **WhoSampled** du morceau, où sont listés tous ses samples.
 
 - ✎ (au survol) : corriger l'artiste ou le titre si la détection s'est trompée (+ lien vers la recherche WhoSampled).
