@@ -1,17 +1,15 @@
 {
   "manifest_version": 3,
   "name": "Samplé",
-  "version": "1.0.0",
-  "description": "Retrouve les samples du morceau qui passe sur YouTube (Genius, MusicBrainz, lien WhoSampled).",
+  "version": "2.0.0",
+  "description": "Sur YouTube, un bouton ouvre la page WhoSampled du morceau qui passe, avec tous ses samples.",
   "permissions": ["storage"],
-  "host_permissions": ["https://api.genius.com/*", "https://musicbrainz.org/*"],
   "background": { "service_worker": "background.js" },
   "content_scripts": [
     { "matches": ["https://www.youtube.com/*"], "js": ["content.js"], "run_at": "document_idle" }
   ],
-  "options_page": "options.html",
   "action": {
-    "default_title": "Samplé : réglages",
+    "default_title": "Samplé : voir les samples du morceau",
     "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
   },
   "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
